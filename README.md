@@ -1,0 +1,1 @@
+avtostoritve_nartnik
